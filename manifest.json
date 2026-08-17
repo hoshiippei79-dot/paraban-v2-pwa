@@ -1,0 +1,12 @@
+{
+  "id": "./",
+  "name": "ハマのパレット番長 Ver.2",
+  "short_name": "パレ番",
+  "description": "旭平硝子加工株式会社 パレット管理システム",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f4ec",
+  "theme_color": "#163b6c"
+}
